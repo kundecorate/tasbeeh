@@ -1,0 +1,19 @@
+{
+  "@@locale": "ar",
+  "counters": "العدادات",
+  "addCounter": "إضافة عداد",
+  "editCounter": "تعديل العداد",
+  "selectDhikr": "اختر الذكر",
+  "customDhikr": "مخصص",
+  "counterName": "اسم العداد",
+  "lapLimit": "حد الجولة (0 = بلا حد)",
+  "save": "حفظ",
+  "resetCount": "إعادة ضبط العدد",
+  "resetTimer": "إعادة ضبط المؤقت",
+  "resetAll": "إعادة ضبط الكل",
+  "total": "الإجمالي",
+  "laps": "الجولات",
+  "sessions": "مرات الضبط",
+  "unlimited": "بلا حد",
+  "lapCompleted": "اكتملت الجولة {lap}"
+}

@@ -1,0 +1,19 @@
+{
+  "@@locale": "hi",
+  "counters": "काउंटर",
+  "addCounter": "काउंटर जोड़ें",
+  "editCounter": "काउंटर संपादित करें",
+  "selectDhikr": "ज़िक्र चुनें",
+  "customDhikr": "अपना",
+  "counterName": "काउंटर का नाम",
+  "lapLimit": "लैप सीमा (0 = कोई सीमा नहीं)",
+  "save": "सहेजें",
+  "resetCount": "गिनती रीसेट करें",
+  "resetTimer": "टाइमर रीसेट करें",
+  "resetAll": "सब रीसेट करें",
+  "total": "कुल",
+  "laps": "लैप",
+  "sessions": "रीसेट",
+  "unlimited": "कोई सीमा नहीं",
+  "lapCompleted": "लैप {lap} पूरी हुई"
+}

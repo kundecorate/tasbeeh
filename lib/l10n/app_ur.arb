@@ -1,0 +1,19 @@
+{
+  "@@locale": "ur",
+  "counters": "کاؤنٹرز",
+  "addCounter": "کاؤنٹر شامل کریں",
+  "editCounter": "کاؤنٹر میں ترمیم",
+  "selectDhikr": "ذکر منتخب کریں",
+  "customDhikr": "اپنی مرضی",
+  "counterName": "کاؤنٹر کا نام",
+  "lapLimit": "لیپ کی حد (0 = کوئی حد نہیں)",
+  "save": "محفوظ کریں",
+  "resetCount": "گنتی ری سیٹ کریں",
+  "resetTimer": "ٹائمر ری سیٹ کریں",
+  "resetAll": "سب ری سیٹ کریں",
+  "total": "کل",
+  "laps": "لیپس",
+  "sessions": "ری سیٹ",
+  "unlimited": "کوئی حد نہیں",
+  "lapCompleted": "لیپ {lap} مکمل ہوئی"
+}

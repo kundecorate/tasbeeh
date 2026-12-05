@@ -1,0 +1,24 @@
+{
+  "@@locale": "en",
+  "counters": "Counters",
+  "addCounter": "Add Counter",
+  "editCounter": "Edit Counter",
+  "selectDhikr": "SELECT DHIKR",
+  "customDhikr": "Custom",
+  "counterName": "Counter name",
+  "lapLimit": "Lap limit (0 = no limit)",
+  "save": "Save",
+  "resetCount": "Reset count",
+  "resetTimer": "Reset timer",
+  "resetAll": "Reset all",
+  "total": "Total",
+  "laps": "Laps",
+  "sessions": "Resets",
+  "unlimited": "No limit",
+  "lapCompleted": "Lap {lap} completed",
+  "@lapCompleted": {
+    "placeholders": {
+      "lap": { "type": "int" }
+    }
+  }
+}
